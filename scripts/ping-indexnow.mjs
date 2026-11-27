@@ -20,6 +20,7 @@ const URLS = [
   'https://www.filetoolskit.com/image-optimizer',
   'https://www.filetoolskit.com/file-converter',
   'https://www.filetoolskit.com/qr-generator',
+  'https://www.filetoolskit.com/svg-qr-code-generator',
   'https://www.filetoolskit.com/dev-tools',
   'https://www.filetoolskit.com/markdown-editor',
   'https://www.filetoolskit.com/svg-editor',

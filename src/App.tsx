@@ -84,6 +84,7 @@ export default function App() {
                 <Route path="/currency-crypto" element={<WithArticle slug="currency-crypto"><CurrencyCryptoPage /></WithArticle>} />
                 <Route path="/dev-tools" element={<WithArticle slug="dev-tools"><DevToolsPage /></WithArticle>} />
                 <Route path="/qr-generator" element={<WithArticle slug="qr-generator"><QrGeneratorPage /></WithArticle>} />
+                <Route path="/svg-qr-code-generator" element={<WithArticle slug="qr-generator"><QrGeneratorPage /></WithArticle>} />
                 <Route path="/social-studio" element={<WithArticle slug="social-studio"><SocialStudioPage /></WithArticle>} />
                 <Route path="/health-calc" element={<WithArticle slug="health-calc"><HealthCalcPage /></WithArticle>} />
                 <Route path="/markdown-editor" element={<WithArticle slug="markdown-editor"><MarkdownEditorPage /></WithArticle>} />

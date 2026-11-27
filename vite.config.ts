@@ -94,12 +94,12 @@ const shells: Record<string, Shell> = {
     ],
   },
   '/page-numbers': {
-    title: 'Add page numbers to a PDF in your browser | FileTools Kit',
-    description: 'Stamp page labels at the bottom or top, as 1, 1 / N, or Page 1 of N. Runs in this tab with pdf-lib. No upload API.',
+    title: 'Add Page Numbers to PDF Online — Thesis, Reports & Docs in Browser | FileTools Kit',
+    description: 'Add page numbers to your thesis, dissertation, research paper, or report before submitting. Choose position, custom start page, and format (Page 1 of N). 100% in-browser.',
     h1: 'Add page numbers to a PDF in your browser',
     paragraphs: [
-      'Page Numbers draws a label on each page from a starting number you choose. Formats are a plain number, 1 / N, or Page 1 of N, at the top or bottom. The stamp is added with pdf-lib in this tab.',
-      'Number the file after you merge, split, or reorder. If you number first and then move pages, the labels lie. The tool does not read numbers that are already printed in the scan. It counts pages in the file.',
+      'Page Numbers draws a label on each page from a starting number you choose. Ideal for university thesis papers, dissertations, and official filings before submitting. Formats are a plain number, 1 / N, or Page 1 of N, at the top or bottom.',
+      'Number the file after you merge, split, or reorder. The stamp is added with pdf-lib in this tab with selectable text and intact formatting.',
       'The download is a new PDF. Open it and check the first and last page before you send it. A reload drops the source from the tab.',
     ],
   },
@@ -134,13 +134,13 @@ const shells: Record<string, Shell> = {
     ],
   },
   '/qr-generator': {
-    title: 'Create a QR code for a URL or line of text | FileTools Kit',
-    description: 'Encode a URL or short text and export PNG or SVG in this tab. No short-link is hosted here. No scan analytics.',
-    h1: 'Create a QR code in your browser',
+    title: 'Free SVG QR Code Generator — Transparent Background & Vector PNG | FileTools Kit',
+    description: 'Generate vector SVG and transparent background PNG QR codes for URLs, Wi-Fi networks, and contact cards. Free, high-resolution, no signup.',
+    h1: 'Free SVG & PNG QR Code Generator',
     paragraphs: [
-      'QR Generator encodes a URL, Wi-Fi details, a contact card (vCard), an email address, or a short line of text, and exports PNG or SVG. The code is drawn in this tab. FileTools Kit does not host a redirect behind it and does not count scans.',
-      'Use a URL you have already opened. A long payload makes a dense code that a phone camera misses. If the address changes later, a printed code still points at the old one. SVG is the better export for a print shop. PNG is enough for a slide.',
-      'Scan the export with your own phone before you print a stack of flyers.',
+      'QR Generator creates high-resolution vector SVG and transparent background PNG QR codes for URLs, Wi-Fi networks, contact vCards, emails, or short text.',
+      'Vector SVG export is infinitely scalable for print posters, signs, banners, and business cards without pixelation. Transparent PNG export integrates seamlessly into presentations, slides, and websites.',
+      'Everything is drawn locally in your browser tab. No tracking links, no redirects, and no file uploads.',
     ],
   },
   '/dev-tools': {

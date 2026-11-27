@@ -35,6 +35,7 @@ export const QrGeneratorPage: React.FC = () => {
   // Styling states
   const [fgColor, setFgColor] = useState('#0A2540');
   const [bgColor, setBgColor] = useState('#FFFFFF');
+  const [isTransparent, setIsTransparent] = useState(false);
   const [eccLevel, setEccLevel] = useState<'L' | 'M' | 'Q' | 'H'>('H');
   const [marginSize, setMarginSize] = useState(2);
 
@@ -64,6 +65,7 @@ export const QrGeneratorPage: React.FC = () => {
   // Render QR Code onto canvas and generate SVG string
   useEffect(() => {
     if (canvasRef.current) {
+      const effectiveBg = isTransparent ? '#00000000' : bgColor;
       QRCode.toCanvas(
         canvasRef.current,
         qrPayload,
@@ -73,7 +75,7 @@ export const QrGeneratorPage: React.FC = () => {
           errorCorrectionLevel: eccLevel,
           color: {
             dark: fgColor,
-            light: bgColor
+            light: effectiveBg
           }
         },
         (error) => {
@@ -89,7 +91,7 @@ export const QrGeneratorPage: React.FC = () => {
           errorCorrectionLevel: eccLevel,
           color: {
             dark: fgColor,
-            light: bgColor
+            light: effectiveBg
           }
         },
         (err, str) => {
@@ -97,7 +99,7 @@ export const QrGeneratorPage: React.FC = () => {
         }
       );
     }
-  }, [qrPayload, fgColor, bgColor, eccLevel, marginSize]);
+  }, [qrPayload, fgColor, bgColor, isTransparent, eccLevel, marginSize]);
 
   const downloadPng = () => {
     if (!canvasRef.current) return;
@@ -133,10 +135,10 @@ export const QrGeneratorPage: React.FC = () => {
           </div>
           <h1 className="text-2xl sm:text-3xl font-black text-[#0A2540] flex items-center gap-2.5">
             <QrCode className="w-7 h-7 text-[#EA580C]" />
-            QR Generator
+            SVG &amp; PNG QR Code Generator
           </h1>
           <p className="text-xs sm:text-sm text-slate-600 mt-1 font-medium">
-            Encode a URL, Wi-Fi network, vCard, or text. Export PNG or SVG. Work stays in this tab.
+            Create high-resolution vector SVG and transparent background PNG QR codes for URLs, Wi-Fi, vCard, and text. 100% in-browser, no upload.
           </p>
           <p className="text-xs text-slate-500 mt-2 font-medium">
             Guide:{' '}
@@ -333,12 +335,22 @@ export const QrGeneratorPage: React.FC = () => {
                   <input
                     id="qr-bg"
                     type="color"
+                    disabled={isTransparent}
                     value={bgColor}
                     onChange={(e) => setBgColor(e.target.value)}
-                    className="w-8 h-8 rounded-lg cursor-pointer bg-transparent border-0"
+                    className="w-8 h-8 rounded-lg cursor-pointer bg-transparent border-0 disabled:opacity-30"
                   />
-                  <span className="font-mono text-[11px] text-slate-600">{bgColor}</span>
+                  <span className="font-mono text-[11px] text-slate-600">{isTransparent ? 'Transparent' : bgColor}</span>
                 </div>
+                <label className="flex items-center gap-1.5 mt-2 text-[11px] text-slate-600 font-semibold cursor-pointer">
+                  <input
+                    type="checkbox"
+                    checked={isTransparent}
+                    onChange={(e) => setIsTransparent(e.target.checked)}
+                    className="rounded border-slate-300 text-[#EA580C] focus:ring-[#EA580C]"
+                  />
+                  <span>Transparent background</span>
+                </label>
               </div>
 
               <div>

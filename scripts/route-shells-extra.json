@@ -98,5 +98,15 @@
       "Uses mammoth and client-side PDF generation to extract document text and build downloadable PDFs locally.",
       "Ideal for quick resume, essay, or letter exports when you don't have Microsoft Office installed."
     ]
+  },
+  "/svg-qr-code-generator": {
+    "title": "SVG QR Code Generator Online Free — Vector & Transparent Background | FileTools Kit",
+    "description": "Create vector SVG QR codes with transparent backgrounds. Crisp, infinitely scalable for printing, signs, and web design. In-browser export.",
+    "h1": "Free SVG QR Code Generator with Transparent Background",
+    "paragraphs": [
+      "SVG QR Code Generator creates sharp, infinitely scalable vector QR codes that never pixelate when printed on posters, packaging, or marketing signs.",
+      "Export transparent background QR codes or custom palette colors directly into SVG format for Adobe Illustrator, Figma, or CSS styling.",
+      "Runs entirely inside your browser with client-side JavaScript. No URL redirects, no accounts, and no subscriptions."
+    ]
   }
 }
