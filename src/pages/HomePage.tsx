@@ -3,6 +3,7 @@ import { Hero } from '../components/home/Hero';
 
 const ToolGrid = lazy(() => import('../components/home/ToolGrid').then((m) => ({ default: m.ToolGrid })));
 const WorkflowPresets = lazy(() => import('../components/home/WorkflowPresets').then((m) => ({ default: m.WorkflowPresets })));
+const FeaturedGuides = lazy(() => import('../components/home/FeaturedGuides').then((m) => ({ default: m.FeaturedGuides })));
 const SecurityArchitecture = lazy(() => import('../components/home/SecurityArchitecture').then((m) => ({ default: m.SecurityArchitecture })));
 const LiveSystemDiagnostics = lazy(() => import('../components/home/LiveSystemDiagnostics').then((m) => ({ default: m.LiveSystemDiagnostics })));
 const FaqSection = lazy(() => import('../components/home/FaqSection').then((m) => ({ default: m.FaqSection })));
@@ -27,6 +28,7 @@ export const HomePage: React.FC = () => {
           selectedCategory={selectedCategory}
         />
         <WorkflowPresets />
+        <FeaturedGuides />
         <SecurityArchitecture />
         <LiveSystemDiagnostics />
         <HomeExplainer />
