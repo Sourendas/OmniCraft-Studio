@@ -44,7 +44,13 @@
     {"source": "/guides/csv-to-json", "destination": "/guides/csv-to-json.html", "permanent": true},
     {"source": "/guides/base64-explained", "destination": "/guides/base64-explained.html", "permanent": true},
     {"source": "/guides/bmi-what-it-means", "destination": "/guides/bmi-what-it-means.html", "permanent": true},
-    {"source": "/guides/currency-conversion-basics", "destination": "/guides/currency-conversion-basics.html", "permanent": true}
+    {"source": "/guides/currency-conversion-basics", "destination": "/guides/currency-conversion-basics.html", "permanent": true},
+    {"source": "/currency-converter", "destination": "/currency-crypto", "permanent": true},
+    {"source": "/excel-to-pdf", "destination": "/file-converter", "permanent": true},
+    {"source": "/pdf-to-excel", "destination": "/file-converter", "permanent": true},
+    {"source": "/guides/add-page-numbers-to-pdf.html", "destination": "/guides/page-numbers-pdf.html", "permanent": true},
+    {"source": "/guides/convert-word-to-pdf-free.html", "destination": "/docx-to-pdf", "permanent": true},
+    {"source": "/guides/merge-pdf-files-online.html", "destination": "/guides/merge-pdf-in-browser.html", "permanent": true}
   ],
   "headers": [
     {"source": "/tools/(.*)", "headers": [{"key": "Cache-Control", "value": "public, max-age=31536000, immutable"}]}
