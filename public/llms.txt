@@ -1,30 +1,54 @@
 # FileTools Kit
 
-> Free in-browser file tools at https://www.filetoolskit.com. Merge and split PDFs, convert and compress images, build a resume PDF, make QR codes, hash text, and more. Work runs in the visitor's browser tab. Operator: Souren Das, Bengaluru, India. Support and privacy requests: support@filetoolskit.com.
+> Free in-browser file tools at https://www.filetoolskit.com. Merge, split, rotate, number, and compress PDFs, convert Word/DOCX and images (PNG/JPG/WebP), build an ATS resume PDF, generate static PNG/SVG QR codes, convert CSV to JSON, format JSON, and hash text. Work runs 100% locally in the visitor's browser tab. Operator: Souren Das, Bengaluru, India. Support: support@filetoolskit.com.
 
 The site does not operate a file-upload API. Encrypted PDFs may fail. Currency rates are static examples. Health numbers are not medical advice. Resume match % is local keyword overlap, not an employer ATS.
 
-## Tools
+## PDF & Document Tools
 
-- [Resume Builder](https://www.filetoolskit.com/resume-builder): Form plus local keyword overlap and PDF export.
 - [PDF Suite](https://www.filetoolskit.com/pdf-suite): Merge, split, rotate, text watermark with pdf-lib.
+- [Merge PDF](https://www.filetoolskit.com/merge-pdf): Combine multiple PDFs in order in your browser.
+- [Split PDF](https://www.filetoolskit.com/split-pdf): Extract page ranges (e.g. 1-3,5) into a new PDF.
+- [Compress PDF](https://www.filetoolskit.com/compress-pdf): Reduce PDF file size in-tab.
+- [Compress PDF to 200 KB](https://www.filetoolskit.com/compress-pdf-to-200kb): Target 200 KB portal upload limits.
+- [Compress PDF to 100 KB](https://www.filetoolskit.com/compress-pdf-to-100kb): Target 100 KB portal upload limits.
+- [Compress PDF to 50 KB](https://www.filetoolskit.com/compress-pdf-to-50kb): Target strict 50 KB upload limits.
+- [Compress PDF to 500 KB](https://www.filetoolskit.com/compress-pdf-to-500kb): Target 500 KB upload limits.
+- [Organize PDF](https://www.filetoolskit.com/organize-pdf): Reorder, rotate, and delete PDF pages.
+- [Rotate PDF](https://www.filetoolskit.com/rotate-pdf): Fix sideways scanned PDFs.
+- [Add Page Numbers](https://www.filetoolskit.com/page-numbers): Number thesis, dissertation, and report PDFs.
+- [Password Protect PDF](https://www.filetoolskit.com/password-protect-pdf): Encrypt PDFs locally.
+- [JPG to PDF](https://www.filetoolskit.com/jpg-to-pdf) & [PNG to PDF](https://www.filetoolskit.com/png-to-pdf): Convert images to PDF.
+- [PDF to JPG](https://www.filetoolskit.com/pdf-to-jpg): Render PDF pages to JPG or PNG.
+- [Word to PDF](https://www.filetoolskit.com/word-to-pdf) & [DOCX to PDF](https://www.filetoolskit.com/docx-to-pdf): Convert Word documents to PDF in-tab.
+- [Resume Builder](https://www.filetoolskit.com/resume-builder): Form plus local keyword overlap and PDF export.
+
+## Image, QR & Vector Tools
+
+- [Image Optimizer](https://www.filetoolskit.com/image-optimizer): Canvas compress and resize (PNG, JPG, WebP).
+- [WebP to PNG](https://www.filetoolskit.com/webp-to-png): Convert WebP images to PNG or JPG locally.
 - [File Converter](https://www.filetoolskit.com/file-converter): PNG/JPG/WebP, audio to WAV, DOCX text export.
-- [Image Optimizer](https://www.filetoolskit.com/image-optimizer): Canvas compress and resize.
-- [Currency Worksheet](https://www.filetoolskit.com/currency-crypto): Static example rates, not live FX.
-- [Dev Tools](https://www.filetoolskit.com/dev-tools): JSON/CSV, regex, Base64, SHA hashes.
-- [QR Generator](https://www.filetoolskit.com/qr-generator): URL, Wi-Fi, vCard, email, text; PNG/SVG export.
+- [QR Generator](https://www.filetoolskit.com/qr-generator): Static URL, Wi-Fi, vCard, email, text; PNG/SVG export.
+- [SVG QR Code Generator](https://www.filetoolskit.com/svg-qr-code-generator): Vector SVG and transparent background QR codes.
+- [SVG Studio](https://www.filetoolskit.com/svg-editor): Stroke/fill edit; SVG, JSX, PNG export.
+
+## Developer & Productivity Tools
+
+- [CSV to JSON](https://www.filetoolskit.com/csv-to-json): Convert spreadsheet CSV to JSON arrays and back.
+- [JSON Formatter](https://www.filetoolskit.com/json-formatter): Pretty-print, validate, and convert JSON to CSV.
+- [Dev Tools](https://www.filetoolskit.com/dev-tools): JSON/CSV, SQL, regex, Base64, SHA hashes.
+- [Markdown Editor](https://www.filetoolskit.com/markdown-editor): Preview and HTML/MD export.
+- [Text Diff](https://www.filetoolskit.com/text-diff): Side-by-side diff and unified patch.
 - [Social Studio](https://www.filetoolskit.com/social-studio): Unicode text styles and length checks.
 - [Health Calculator](https://www.filetoolskit.com/health-calc): Mifflin-St Jeor estimate, not medical advice.
-- [Markdown Editor](https://www.filetoolskit.com/markdown-editor): Preview and HTML/MD export.
-- [SVG Studio](https://www.filetoolskit.com/svg-editor): Stroke/fill edit; SVG, JSX, PNG export.
-- [Text Diff](https://www.filetoolskit.com/text-diff): Side-by-side diff and unified patch.
+- [Currency Worksheet](https://www.filetoolskit.com/currency-crypto): Static example rates, not live FX.
 
-## Docs
+## Guides & Documentation
 
-- [About](https://www.filetoolskit.com/about.html)
 - [Guides](https://www.filetoolskit.com/guides.html)
+- [What stays in the tab](https://www.filetoolskit.com/guides/what-stays-in-the-tab.html)
+- [About](https://www.filetoolskit.com/about.html)
 - [Privacy](https://www.filetoolskit.com/privacy.html)
 - [Terms](https://www.filetoolskit.com/terms.html)
 - [Cookie policy](https://www.filetoolskit.com/cookie-policy.html)
 - [Contact](https://www.filetoolskit.com/contact.html)
-- [What stays in the tab](https://www.filetoolskit.com/guides/what-stays-in-the-tab.html)

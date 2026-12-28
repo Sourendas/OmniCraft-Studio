@@ -138,5 +138,41 @@
       "Everything runs locally in your browser tab so API keys, config snippets, and test payloads are never sent to an external formatting server.",
       "Includes regex testing, Base64 encoding/decoding, SQL line-breaking, and SHA-256 hashing in the same workspace."
     ]
+  },
+  "/compress-pdf-to-50kb": {
+    "title": "Compress PDF to 50 KB free in your browser — no upload | FileTools Kit",
+    "description": "Shrink PDF documents to fit tight 50 KB portal upload limits directly in your browser tab. Zero file uploads.",
+    "h1": "Compress PDF to 50 KB in your browser",
+    "paragraphs": [
+      "Many government, exam, and KYC portals cap PDF uploads at 50 KB. FileTools Kit rewrites and optimizes your PDF locally in this tab.",
+      "Your document never leaves your device. Compare original and output sizes before downloading."
+    ]
+  },
+  "/compress-pdf-to-500kb": {
+    "title": "Compress PDF to 500 KB free in your browser — no upload | FileTools Kit",
+    "description": "Reduce PDF file size under 500 KB in your browser while preserving text readability. No upload API or sign-up.",
+    "h1": "Compress PDF to 500 KB in your browser",
+    "paragraphs": [
+      "Shrink multi-page resumes, invoices, and scanned packets under 500 KB directly in your browser tab.",
+      "Runs locally with pdf-lib and zero server retention so private documents stay on your computer."
+    ]
+  },
+  "/png-to-pdf": {
+    "title": "Convert PNG to PDF free in your browser — no upload | FileTools Kit",
+    "description": "Combine one or more PNG images into a clean PDF document in your browser tab without uploading files.",
+    "h1": "Convert PNG images to PDF in your browser",
+    "paragraphs": [
+      "Turn PNG screenshots, diagrams, and scanned receipts into a single multi-page PDF locally in this browser tab.",
+      "No file-upload server, no watermarks, and no account required."
+    ]
+  },
+  "/webp-to-png": {
+    "title": "Convert WebP to PNG or JPG free in your browser — no upload | FileTools Kit",
+    "description": "Convert WebP images to PNG or JPEG locally using your browser canvas. Instant download, no server upload.",
+    "h1": "Convert WebP to PNG or JPG in your browser",
+    "paragraphs": [
+      "Convert modern WebP images into widely compatible PNG or JPEG files using the HTML5 Canvas API inside your browser.",
+      "Adjust dimensions or quality and download instantly without sending images to any server."
+    ]
   }
 }

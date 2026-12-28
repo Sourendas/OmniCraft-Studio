@@ -94,6 +94,26 @@ export const SEO_PAGES: Record<string, SeoPage> = {
     'Compress PDF to 100KB online free — in your browser',
     'Shrink PDF size to under 100KB for passport, visa, and institutional upload portals with strict size limits. Fast & private.'
   ),
+  '/compress-pdf-to-50kb': tool(
+    '/compress-pdf-to-50kb',
+    'Compress PDF to 50 KB free in your browser — no upload',
+    'Shrink PDF documents to fit tight 50 KB portal upload limits directly in your browser tab. Zero file uploads.'
+  ),
+  '/compress-pdf-to-500kb': tool(
+    '/compress-pdf-to-500kb',
+    'Compress PDF to 500 KB free in your browser — no upload',
+    'Reduce PDF file size under 500 KB in your browser while preserving text readability. No upload API or sign-up.'
+  ),
+  '/png-to-pdf': tool(
+    '/png-to-pdf',
+    'Convert PNG to PDF free in your browser — no upload',
+    'Combine one or more PNG images into a clean PDF document in your browser tab without uploading files.'
+  ),
+  '/webp-to-png': tool(
+    '/webp-to-png',
+    'Convert WebP to PNG or JPG free in your browser — no upload',
+    'Convert WebP images to PNG or JPEG locally using your browser canvas. Instant download, no server upload.'
+  ),
   '/rotate-pdf': tool(
     '/rotate-pdf',
     'Rotate PDF online free — turn sideways pages in your browser',
@@ -232,6 +252,12 @@ export const TOOL_PATHS = new Set<string>([
   '/organize-pdf',
   '/password-protect-pdf',
   '/compress-pdf',
+  '/compress-pdf-to-200kb',
+  '/compress-pdf-to-100kb',
+  '/compress-pdf-to-50kb',
+  '/compress-pdf-to-500kb',
+  '/png-to-pdf',
+  '/webp-to-png',
   '/file-converter',
   '/docx-to-pdf',
   '/word-to-pdf',

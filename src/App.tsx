@@ -72,7 +72,10 @@ export default function App() {
                 <Route path="/compress-pdf" element={<WithArticle slug="compress-pdf"><InTabPdfJobs job="compress" /></WithArticle>} />
                 <Route path="/compress-pdf-to-200kb" element={<WithArticle slug="compress-pdf"><InTabPdfJobs job="compress" targetKb={200} /></WithArticle>} />
                 <Route path="/compress-pdf-to-100kb" element={<WithArticle slug="compress-pdf"><InTabPdfJobs job="compress" targetKb={100} /></WithArticle>} />
+                <Route path="/compress-pdf-to-50kb" element={<WithArticle slug="compress-pdf"><InTabPdfJobs job="compress" targetKb={50} /></WithArticle>} />
+                <Route path="/compress-pdf-to-500kb" element={<WithArticle slug="compress-pdf"><InTabPdfJobs job="compress" targetKb={500} /></WithArticle>} />
                 <Route path="/jpg-to-pdf" element={<WithArticle slug="jpg-to-pdf"><InTabPdfJobs job="jpg" /></WithArticle>} />
+                <Route path="/png-to-pdf" element={<WithArticle slug="jpg-to-pdf"><InTabPdfJobs job="jpg" /></WithArticle>} />
                 <Route path="/page-numbers" element={<WithArticle slug="page-numbers"><InTabPdfJobs job="numbers" /></WithArticle>} />
                 <Route path="/pdf-to-jpg" element={<WithArticle slug="pdf-to-jpg"><PdfToImagesPage /></WithArticle>} />
                 <Route path="/organize-pdf" element={<WithArticle slug="organize-pdf"><OrganizePdfPage /></WithArticle>} />
@@ -82,6 +85,7 @@ export default function App() {
                 <Route path="/docx-to-pdf" element={<WithArticle slug="file-converter"><FileConverterPage /></WithArticle>} />
                 <Route path="/word-to-pdf" element={<WithArticle slug="file-converter"><FileConverterPage /></WithArticle>} />
                 <Route path="/image-optimizer" element={<WithArticle slug="image-optimizer"><ImageOptimizerPage /></WithArticle>} />
+                <Route path="/webp-to-png" element={<WithArticle slug="image-optimizer"><ImageOptimizerPage /></WithArticle>} />
                 <Route path="/currency-crypto" element={<WithArticle slug="currency-crypto"><CurrencyCryptoPage /></WithArticle>} />
                 <Route path="/dev-tools" element={<WithArticle slug="dev-tools"><DevToolsPage /></WithArticle>} />
                 <Route path="/csv-to-json" element={<WithArticle slug="dev-tools"><DevToolsPage /></WithArticle>} />
