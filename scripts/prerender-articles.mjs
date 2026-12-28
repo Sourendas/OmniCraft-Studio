@@ -77,7 +77,10 @@ function homeArticleHtml(tools, faqs) {
     { name: 'Compress PDF to 100 KB', route: '/compress-pdf-to-100kb', description: 'Maximum client-side compression to fit tight 100 KB document requirements.' },
     { name: 'Rotate PDF Pages', route: '/rotate-pdf', description: 'Fix sideways and upside-down scanned contracts, receipts, and pages with 90° and 180° rotation.' },
     { name: 'DOCX to PDF Converter', route: '/docx-to-pdf', description: 'Convert Microsoft Word documents to clean, standardized PDF format in this tab.' },
+    { name: 'Word to PDF Converter', route: '/word-to-pdf', description: 'Convert Word (.docx) files to PDF locally in your browser without uploading.' },
     { name: 'SVG Vector QR Code Generator', route: '/svg-qr-code-generator', description: 'Generate infinitely scalable vector SVG and transparent PNG QR codes for print packaging and cards.' },
+    { name: 'CSV to JSON Converter', route: '/csv-to-json', description: 'Convert spreadsheet CSV exports to clean JSON arrays and back in your browser tab.' },
+    { name: 'JSON Formatter & Validator', route: '/json-formatter', description: 'Format, pretty-print, and validate JSON payloads locally with zero server upload.' },
   ];
 
   h += '<h3>Complete Tool Directory</h3>';
@@ -87,12 +90,16 @@ function homeArticleHtml(tools, faqs) {
       h += `<li><a href="${esc(t.route)}"><strong>${esc(t.name)}:</strong></a> ${esc(t.description)}</li>`;
     }
     if (cat === 'Document & Career') {
-      for (const pt of programmaticTools.slice(0, 4)) {
+      for (const pt of programmaticTools.slice(0, 5)) {
         h += `<li><a href="${esc(pt.route)}"><strong>${esc(pt.name)}:</strong></a> ${esc(pt.description)}</li>`;
       }
     } else if (cat === 'Media & Graphics') {
-      const pt = programmaticTools[4];
+      const pt = programmaticTools[5];
       h += `<li><a href="${esc(pt.route)}"><strong>${esc(pt.name)}:</strong></a> ${esc(pt.description)}</li>`;
+    } else if (cat === 'Developer & Data') {
+      for (const pt of programmaticTools.slice(6, 8)) {
+        h += `<li><a href="${esc(pt.route)}"><strong>${esc(pt.name)}:</strong></a> ${esc(pt.description)}</li>`;
+      }
     }
     h += '</ul>';
   }

@@ -80,9 +80,12 @@ export default function App() {
                 <Route path="/password-protect-pdf" element={<WithArticle slug="password-protect-pdf"><ProtectPdfPage /></WithArticle>} />
                 <Route path="/file-converter" element={<WithArticle slug="file-converter"><FileConverterPage /></WithArticle>} />
                 <Route path="/docx-to-pdf" element={<WithArticle slug="file-converter"><FileConverterPage /></WithArticle>} />
+                <Route path="/word-to-pdf" element={<WithArticle slug="file-converter"><FileConverterPage /></WithArticle>} />
                 <Route path="/image-optimizer" element={<WithArticle slug="image-optimizer"><ImageOptimizerPage /></WithArticle>} />
                 <Route path="/currency-crypto" element={<WithArticle slug="currency-crypto"><CurrencyCryptoPage /></WithArticle>} />
                 <Route path="/dev-tools" element={<WithArticle slug="dev-tools"><DevToolsPage /></WithArticle>} />
+                <Route path="/csv-to-json" element={<WithArticle slug="dev-tools"><DevToolsPage /></WithArticle>} />
+                <Route path="/json-formatter" element={<WithArticle slug="dev-tools"><DevToolsPage /></WithArticle>} />
                 <Route path="/qr-generator" element={<WithArticle slug="qr-generator"><QrGeneratorPage /></WithArticle>} />
                 <Route path="/svg-qr-code-generator" element={<WithArticle slug="qr-generator"><QrGeneratorPage /></WithArticle>} />
                 <Route path="/social-studio" element={<WithArticle slug="social-studio"><SocialStudioPage /></WithArticle>} />

@@ -104,6 +104,11 @@ export const SEO_PAGES: Record<string, SeoPage> = {
     'Convert DOCX to PDF in your browser free — no upload',
     'Convert Word DOCX documents to clean text PDF directly in your browser. Fast, private, and runs 100% on your device.'
   ),
+  '/word-to-pdf': tool(
+    '/word-to-pdf',
+    'Convert Word to PDF free in your browser — no upload',
+    'Convert Word (.docx) files to clean PDF directly in your browser tab. Fast, private, and runs 100% locally without uploading your document.'
+  ),
   '/guides/compress-pdf-in-browser': {
     path: '/guides/compress-pdf-in-browser.html',
     title: 'How to compress a PDF in the browser | FileTools Kit',
@@ -123,6 +128,8 @@ export const SEO_PAGES: Record<string, SeoPage> = {
     'Create vector SVG QR codes with transparent backgrounds. Crisp, infinitely scalable for printing, signs, and web design. In-browser export.'
   ),
   '/dev-tools': tool('/dev-tools', 'Convert JSON and CSV, test regex, and hash text in your browser', 'Convert flat JSON to CSV and back, format SQL, test JavaScript regex, encode Base64, and make SHA hashes in this tab. No MD5.'),
+  '/csv-to-json': tool('/csv-to-json', 'Free CSV to JSON & JSON to CSV Converter in Browser', 'Convert CSV spreadsheet exports to clean JSON arrays or flat JSON objects to CSV in your browser. No file upload, instant copy and download.'),
+  '/json-formatter': tool('/json-formatter', 'Free JSON Formatter & Validator in Browser — No Upload', 'Format, pretty-print, validate, and convert JSON to CSV directly in your browser tab. Private client-side tool with zero server upload.'),
   '/markdown-editor': tool('/markdown-editor', 'Write and preview Markdown in your browser', 'Write Markdown with a live preview, download a .md file, or copy the HTML. Runs in this tab. Refreshing can clear unsaved text.'),
   '/svg-editor': tool('/svg-editor', 'Edit SVG colors and export PNG or JSX', 'Paste SVG markup, change stroke and fill, then download SVG or PNG, or copy minified SVG and a React JSX component. Runs in this tab.'),
   '/text-diff': tool('/text-diff', 'Compare two texts and export a patch', 'Paste an original and a changed text, see insertions and deletions side by side, and copy or download a unified .patch file. Runs in this tab.'),
@@ -226,9 +233,14 @@ export const TOOL_PATHS = new Set<string>([
   '/password-protect-pdf',
   '/compress-pdf',
   '/file-converter',
+  '/docx-to-pdf',
+  '/word-to-pdf',
   '/image-optimizer',
   '/qr-generator',
+  '/svg-qr-code-generator',
   '/dev-tools',
+  '/csv-to-json',
+  '/json-formatter',
   '/markdown-editor',
   '/svg-editor',
   '/text-diff',

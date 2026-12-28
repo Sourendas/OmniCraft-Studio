@@ -108,5 +108,35 @@
       "Export transparent background QR codes or custom palette colors directly into SVG format for Adobe Illustrator, Figma, or CSS styling.",
       "Runs entirely inside your browser with client-side JavaScript. No URL redirects, no accounts, and no subscriptions."
     ]
+  },
+  "/word-to-pdf": {
+    "title": "Convert Word to PDF free in your browser — no upload | FileTools Kit",
+    "description": "Convert Word (.docx) files to clean PDF directly in your browser tab. Fast, private, and runs 100% locally without uploading your document.",
+    "h1": "Convert Word to PDF free in your browser",
+    "paragraphs": [
+      "Convert Microsoft Word (.docx) files into clean text PDFs directly in your browser tab without uploading confidential resumes, contracts, or essays to a remote server.",
+      "Runs locally using mammoth and client-side PDF generation in JavaScript so your document stays on your device.",
+      "Ideal for quick PDF exports on any computer or phone when you do not have Word installed."
+    ]
+  },
+  "/csv-to-json": {
+    "title": "Free CSV to JSON & JSON to CSV Converter in Browser | FileTools Kit",
+    "description": "Convert CSV spreadsheet exports to clean JSON arrays or flat JSON objects to CSV in your browser. No file upload, instant copy and download.",
+    "h1": "Free CSV to JSON & JSON to CSV Converter in Browser",
+    "paragraphs": [
+      "Paste CSV spreadsheet data from Excel or Google Sheets and convert it to formatted JSON arrays of objects instantly inside your browser tab.",
+      "You can also convert flat JSON arrays back into CSV for spreadsheets, inspect syntax errors, or format payloads without sending data to a backend server.",
+      "Built for developers, analysts, and students working with API payloads or tabular exports."
+    ]
+  },
+  "/json-formatter": {
+    "title": "Free JSON Formatter & Validator in Browser — No Upload | FileTools Kit",
+    "description": "Format, pretty-print, validate, and convert JSON to CSV directly in your browser tab. Private client-side tool with zero server upload.",
+    "h1": "Free JSON Formatter & Validator in your browser",
+    "paragraphs": [
+      "Paste raw or minified JSON to pretty-print with clean indentation, catch syntax errors immediately, and convert flat JSON arrays to CSV.",
+      "Everything runs locally in your browser tab so API keys, config snippets, and test payloads are never sent to an external formatting server.",
+      "Includes regex testing, Base64 encoding/decoding, SQL line-breaking, and SHA-256 hashing in the same workspace."
+    ]
   }
 }
